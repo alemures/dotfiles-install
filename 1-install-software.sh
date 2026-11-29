@@ -9,12 +9,13 @@ sudo apt install -y fonts-ubuntu fonts-font-awesome fonts-noto-color-emoji
 # General Utils
 sudo apt install -y alsa-utils hsetroot dunst libnotify-bin scrot xclip lxpolkit lxappearance lxrandr xfce4-power-manager picom
 # Software
-sudo apt install -y vim-gtk3 ranger curl
+sudo apt install -y curl psmisc tmux
 # WiFi
 sudo apt install -y rfkill resolvconf dhcpcd-base
 
-# Additional packages
-sudo apt install -y psmisc btop ripgrep fzf fastfetch
+# Install mise (used to install and manage development tools)
+curl -fsSL https://mise.run | sh
 
-# Install bun
-curl -fsSL https://bun.com/install | bash
+# Install development tools
+mise use -g bun@latest neovim@latest fd@latest yazi@latest fzf@latest ripgrep@latest fastfetch@latest btop@latest
+
