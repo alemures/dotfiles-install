@@ -9,7 +9,7 @@ sudo apt install -y fonts-ubuntu fonts-font-awesome fonts-noto-color-emoji
 # General Utils
 sudo apt install -y alsa-utils hsetroot dunst libnotify-bin scrot xclip lxpolkit lxappearance lxrandr xfce4-power-manager picom
 # Software
-sudo apt install -y curl psmisc tmux
+sudo apt install -y curl psmisc tmux rofi
 # WiFi
 sudo apt install -y rfkill resolvconf dhcpcd-base
 
