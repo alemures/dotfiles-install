@@ -1,7 +1,7 @@
 #!/bin/bash
 
 # Window Manager and terminal
-sudo apt install -y xorg i3 rxvt-unicode
+sudo apt install -y xorg i3 rxvt-unicode alacritty
 # Themes gtk and qt
 sudo apt install -y gnome-themes-extra adwaita-icon-theme adwaita-qt qt5ct
 # General Utils
