@@ -18,5 +18,5 @@ curl -fsSL https://mise.run | sh
 mise use -g bun@latest neovim@latest fd@latest yazi@latest fzf@latest ripgrep@latest fastfetch@latest btop@latest github:getnf/getnf
 
 # Install fonts
-getnf -i Ubuntu,UbuntuMono
+getnf -i Ubuntu,JetBrainsMono
 
