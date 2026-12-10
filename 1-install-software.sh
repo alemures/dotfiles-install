@@ -3,7 +3,7 @@
 # Window Manager and terminal
 sudo apt install -y xorg i3 rxvt-unicode alacritty
 # Themes gtk and qt
-sudo apt install -y gnome-themes-extra adwaita-icon-theme adwaita-qt qt5ct
+sudo apt install -y gnome-themes-extra adwaita-icon-theme adwaita-qt qt5ct qt6ct
 # General Utils
 sudo apt install -y alsa-utils hsetroot dunst libnotify-bin scrot xclip lxpolkit lxappearance lxrandr xfce4-power-manager picom
 # Software
