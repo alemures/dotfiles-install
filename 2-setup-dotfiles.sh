@@ -25,5 +25,3 @@ config checkout
 config config status.showUntrackedFiles no
 config config remote.origin.fetch +refs/heads/*:refs/remotes/origin/*
 
-# Pull vim plugins and ts scripts
-config submodule update --init --jobs=8 --recommend-shallow
