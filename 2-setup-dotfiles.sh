@@ -1,4 +1,5 @@
 #!/bin/bash
+set -euo pipefail
 
 DOTFILES_FOLDER="$HOME/dotfiles"
 BACKUP_FOLDER="dotfiles-backup"

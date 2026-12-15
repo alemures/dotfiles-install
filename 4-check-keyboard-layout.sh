@@ -1,4 +1,5 @@
 #!/bin/bash
+set -euo pipefail
 
 # localectl set the configration for X11 next time you log in while setxkbmap
 # is applied to the current session

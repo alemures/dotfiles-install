@@ -1,4 +1,5 @@
 #!/bin/bash
+set -euo pipefail
 
 # Window Manager and terminal
 sudo apt install -y xorg i3 rxvt-unicode alacritty
@@ -15,8 +16,7 @@ sudo apt install -y rfkill resolvconf dhcpcd-base
 curl -fsSL https://mise.run | sh
 
 # Install development tools
-mise use -g bun@latest neovim@latest fd@latest yazi@latest fzf@latest ripgrep@latest fastfetch@latest btop@latest github:getnf/getnf
+"$HOME/.local/bin/mise" use -g bun@latest neovim@latest fd@latest yazi@latest fzf@latest ripgrep@latest fastfetch@latest btop@latest github:getnf/getnf
 
 # Install fonts
-getnf -i Ubuntu,JetBrainsMono
-
+"$HOME/.local/bin/mise" exec -- getnf -i Ubuntu,JetBrainsMono
