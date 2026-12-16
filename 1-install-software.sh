@@ -2,7 +2,7 @@
 set -euo pipefail
 
 # Window Manager and terminal
-sudo apt install -y xorg i3 rxvt-unicode alacritty
+sudo apt install -y xorg i3 alacritty
 # Themes gtk and qt
 sudo apt install -y gnome-themes-extra adwaita-icon-theme adwaita-qt qt5ct qt6ct
 # General Utils
