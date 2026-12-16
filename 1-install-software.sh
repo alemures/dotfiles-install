@@ -45,6 +45,7 @@ curl -fsSL https://mise.run | sh
   zoxide@latest \
   gh@latest \
   codex@latest \
+  starship@latest \
   github:getnf/getnf
 
 # Install fonts
