@@ -41,6 +41,8 @@ curl -fsSL https://mise.run | sh
   fastfetch@latest \
   btop@latest \
   jq@latest \
+  eza@latest \
+  zoxide@latest \
   github:getnf/getnf
 
 # Install fonts
