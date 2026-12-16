@@ -43,6 +43,8 @@ curl -fsSL https://mise.run | sh
   jq@latest \
   eza@latest \
   zoxide@latest \
+  gh@latest \
+  codex@latest \
   github:getnf/getnf
 
 # Install fonts
